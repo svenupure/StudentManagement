@@ -1,0 +1,19 @@
+STUDENT MANAGEMENT SYSTEM
+
+Student 1
+Name: Amit
+Roll No: 101
+Class: BSc CS
+Attendance: 90%
+
+Student 2
+Name: Rahul
+Roll No: 102
+Class: BSc CS
+Attendance: 85%
+
+Student 3
+Name: Priya
+Roll No: 103
+Class: BSc CS
+Attendance: 95%
